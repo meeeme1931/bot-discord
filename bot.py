@@ -38,27 +38,33 @@ CATALOGO = {
             "• Sensi 1, 2 y 3 incluidas\n\n"
             "**Optimización:**\n"
             "• Optimización de rendimiento en iOS\n"
-            "• Mejor respuesta táctil y estabilidad FPS"
+            "• Mejor respuesta táctil durante las partidas\n"
+            "• Ajustes para evitar caídas de FPS\n"
+            "• Mayor fluidez y estabilidad"
         )
     },
     "sensi_android": {
         "nombre": "🤖 Sensi Android",
-        "precio": "6 USD",
+        "precio": "8 USD",
         "stock": "✅ Disponible",
         "descripcion": (
+            "**Sensibilidad:**\n"
             "• Configuración DPI + Velocidad de puntero\n"
             "• Ajustes personalizados por marca de teléfono\n"
+            "• Método 2x y full rojo\n"
             "• Guía paso a paso de instalación"
         )
     },
-    "opti_pc": {
-        "nombre": "💻 Optimización PC / Emulador",
-        "precio": "12 USD",
+    "optimizacion": {
+        "nombre": "⚡ Optimización iOS y Android",
+        "precio": "8 USD",
         "stock": "✅ Disponible",
         "descripcion": (
-            "• Ajuste completo de BlueStacks / MSI\n"
-            "• Reducción de input lag y subida de FPS\n"
-            "• Configuración de ejes X/Y perfecta"
+            "**Optimización:**\n"
+            "• Optimización completa de rendimiento en iOS y Android\n"
+            "• Reducción de lag y mejor respuesta táctil\n"
+            "• Ajustes para evitar caídas de FPS\n"
+            "• Mayor fluidez y estabilidad en partidas"
         )
     }
 }
@@ -66,7 +72,7 @@ CATALOGO = {
 # Cupones activos: "CODIGO": "Descripción del descuento"
 CUPONES_ACTIVOS = {
     "FLAWLESS10": "10% de descuento en cualquier producto",
-    "VIP20": "20% de descuento en compras mayores a 10 USD"
+    "VIP20": "20% de descuento en compras mayores a 8 USD"
 }
 
 RESPUESTAS_AUTO = {
