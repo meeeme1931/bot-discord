@@ -78,8 +78,8 @@ CUPONES_ACTIVOS = {
 RESPUESTAS_AUTO = {
     "precio": "💸 Usa el comando `/catalogo` para ver todos nuestros productos y precios, o abre un ticket en soporte.",
     "precios": "💸 Usa el comando `/catalogo` para ver todos nuestros productos y precios, o abre un ticket en soporte.",
-    "pago": "💳 Aceptamos PayPal, Transferencia y Cripto. Abre un ticket para coordinar tu compra.",
-    "pagos": "💳 Aceptamos PayPal, Transferencia y Cripto. Abre un ticket para coordinar tu compra.",
+    "pago": "💳 Aceptamos PayPal,Zelle,Cash App y Binance. Abre un ticket para coordinar tu compra.",
+    "pagos": "💳 Aceptamos PayPal,Zelle,Cash App y Binance. Abre un ticket para coordinar tu compra.",
     "comprar": "🛒 Para realizar un pedido, usa `/catalogo` o abre un ticket en nuestro canal de soporte.",
     "pedido": "🛒 Para realizar un pedido, usa `/catalogo` o abre un ticket en nuestro canal de soporte.",
     "soporte": "🛠️ ¿Necesitas asistencia? Abre un ticket en el canal de soporte y nuestro equipo te atenderá."
