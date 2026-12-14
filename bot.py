@@ -57,7 +57,7 @@ CATALOGO = {
     },
     "optimizacion": {
         "nombre": "⚡ Optimización iOS y Android",
-        "precio": "8 USD",
+        "precio": "5 USD",
         "stock": "✅ Disponible",
         "descripcion": (
             "**Optimización:**\n"
